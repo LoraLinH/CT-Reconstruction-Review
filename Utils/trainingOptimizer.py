@@ -46,8 +46,6 @@ def restore_optimizer(optimizer, saved, model, linfbp_lr=5e-6):
             if 'initial_lr' in restored:
                 restored['initial_lr'] = linfbp_lr
         elif group.get('restore_original_lr') and any(g.get('linfbp_group') for g in old_groups):
-            # Undo the mistakenly reduced rates from the previous update. If
-            # the old model also had a body, retain its original saved rate.
             base = next((g for g in old_groups if not g.get('linfbp_group')), None)
             restored['lr'] = base['lr'] if base is not None else 2e-5
             if 'initial_lr' in restored:
