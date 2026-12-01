@@ -62,8 +62,6 @@ class LEARN(nn.Module):
             raise ValueError('The shared FBP initializer currently requires batch_size=1')
         image = self.fbp(measured)
         if self.training and torch.is_grad_enabled() and self.checkpoint_blocks:
-            # Required by the reentrant checkpoint API in the server's older PyTorch.
-            # Preserve the initializer's graph when FBP is learnable.
             if not image.requires_grad:
                 image = image.detach().requires_grad_()
             for block in self.blocks:
