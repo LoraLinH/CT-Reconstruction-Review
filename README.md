@@ -134,8 +134,6 @@ Results/benchmark/benchmark.csv
 Results/benchmark/benchmark.json
 ```
 
-The JSON report records the GPU, PyTorch version, view count, and timing settings. Use `--warmup` and `--repeats` to change the timing procedure.
-
 ## Method Attribution
 
 Please cite the original method papers, as well as the accompanying review, when using this code. MR-FBP includes author source code in [`third_party/pymrfbp`](third_party/pymrfbp); its source information and license are retained in the included [`README`](third_party/pymrfbp/README.md) and [`COPYING`](third_party/pymrfbp/COPYING).
