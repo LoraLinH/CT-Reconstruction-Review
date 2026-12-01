@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+scipy
+astra-toolbox
+pydicom
+scikit-image
+matplotlib
+opencv-python
+tqdm
+PyWavelets
+ninja
