@@ -99,22 +99,6 @@ def test_model(dataloaders, model, criterion=None, opt=None):
                 ssr_baseline['fsim2'].append(FeatureSIM(final_labels2, noisy_scaled)[0])
 
 
-    '''
-    save_dir = r'E:\new01\TMI_kernel\ModelResults\{}.txt'.format(opt.net_name)
-    with open(save_dir, 'w') as f:
-        for p in psnr:
-            f.write(str(p))
-            f.write('\n')
-        f.write('---------------\n')
-        for n in nmse:
-            f.write(str(n))
-            f.write('\n')
-        f.write('---------------\n')
-        for fs in fsim2:
-            f.write(str(fs))
-            f.write('\n')
-    '''
-
     if not psnr:
         raise ValueError('No test samples processed. Check the dataset path and test batch limit.')
     psnr_rlt_avg = sum(psnr) / len(psnr)
