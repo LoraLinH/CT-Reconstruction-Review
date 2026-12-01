@@ -1,8 +1,4 @@
-"""Dual-domain RED-CNN based on the user's Red_CNN.py architecture.
 
-Two independently parameterized 5-conv/5-deconv networks surround FBP.
-This is a dual-domain extension, not the original image-only RED-CNN.
-"""
 import torch
 from torch import nn
 from torch.utils.checkpoint import checkpoint
@@ -42,7 +38,6 @@ class RED_CNN(nn.Module):
         if x.ndim != 4 or x.shape[1] != 1 or min(x.shape[-2:]) < 21:
             raise ValueError('RED-CNN expects [batch, 1, height, width], both dimensions >= 21')
         if self.training and torch.is_grad_enabled() and self.checkpoint_enabled:
-            # Reentrant checkpoint API works on the server's PyTorch 1.7.
             if not x.requires_grad:
                 x = x.detach().requires_grad_(True)
             return checkpoint(self._forward_impl, x)
