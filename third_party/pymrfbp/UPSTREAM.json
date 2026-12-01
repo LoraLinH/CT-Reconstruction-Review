@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/dmpelt/pymrfbp",
+  "commit": "8a035ea9111fa9bab289b528d971d5b97e0911a5",
+  "file": "mrfbp/astra_plugin.py",
+  "git_blob": "559bf482ee911a5af514c50ca4080da277536328",
+  "sha256": "c32cd487f49829b0f73779eea89d64c9834af527b60bf571c90e7f2e8b0eb8ae",
+  "license": "GPL-3.0-or-later",
+  "modifications": "none; original bytes preserved"
+}

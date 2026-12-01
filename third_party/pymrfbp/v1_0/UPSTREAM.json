@@ -1,0 +1,29 @@
+{
+  "repository": "https://github.com/dmpelt/pymrfbp",
+  "tag": "v1.0",
+  "commit": "5c231a73aa4e8ea1b01dc9d0b574ab64d13b4bee",
+  "license": "GPL-3.0-or-later",
+  "files": {
+    "examples/ASTRAExample.py": {
+      "sha256": "ddab780d40eba6592d9ca560dffefedb26c17daeb1da5e3abc4abd941b4b040b",
+      "git_blob": "75f0476317d72b0e407eeb7d8a11e55a1ca264f1"
+    },
+    "mrfbp/Reconstructor.py": {
+      "sha256": "44b37767e03b5a91806ea2315479808eb95057d86f0f8e857188af85272c7127",
+      "git_blob": "7cf951b0bf0380767c4c1f8caead8fe290805b8a"
+    },
+    "mrfbp/ASTRAProjector.py": {
+      "sha256": "1801adb2e3b2fd68456092e32b8b2973259ade3a4bc357ca4f3f2d7dfcd57436",
+      "git_blob": "2f85e8bdb16340bb1af52974197e371b00437fa2"
+    },
+    "README": {
+      "sha256": "64024132654a74f009a678c4e2ef6fc81a8de08007fe6e641f4f79c9a8a7d6ef",
+      "git_blob": "034bf2b803e450ad80f9f501e01475da6b6aca5d"
+    },
+    "mrfbp/Reductors.py": {
+      "sha256": "72d1bdd6ec4a77f4a270892158792f6c29e776d95fd4da78d890d40aec436b37",
+      "git_blob": "04b23a4f13ce7d5bfd289e211a5b8631488ab253"
+    }
+  },
+  "modifications": "Vendored bytes unchanged; Python 2 runtime shims documented separately"
+}
