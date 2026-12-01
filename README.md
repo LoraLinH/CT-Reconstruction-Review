@@ -1,8 +1,4 @@
-# CT Reconstruction Review
-
-Companion code for the review:
-
-**Revisiting the Evolution of Computed Tomography Reconstruction: From Analytical Algorithms to Deep Learning Models**
+# Revisiting the Evolution of Computed Tomography Reconstruction: From Analytical Algorithms to Deep Learning Models
 
 Hui Lin, Qi Xie, Dong Zeng, Jianhua Ma, and Deyu Meng
 
